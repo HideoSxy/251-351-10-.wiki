@@ -8,9 +8,9 @@
 ## Документация к проекту
 ### Тема 10. Внедрение сообщения в картинку
 ### Алгоритмы и методы:
-RSA (Rivest-Shamir-Adleman)
-SHA-384 (Secure Hash Algorithm 384-bit)
-Метод хорд
+RSA (Rivest-Shamir-Adleman)<br>
+SHA-384 (Secure Hash Algorithm 384-bit)<br>
+Метод хорд<br>
 ### Структура GIT
 фото
 #### Основные ветки:
